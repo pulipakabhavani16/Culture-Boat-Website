@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Cultre Boat | Home</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <!-- Navbar -->
+    <header class="navbar">
+        <h2>CULTRE BOAT</h2>
+
+        <nav>
+            <a href="#home">Home</a>
+            <a href="#shop">Shop</a>
+            <a href="#about">About</a>
+            <a href="#contact">Contact</a>
+        </nav>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="hero" id="home">
+        <h1>Discover Your Style</h1>
+        <p>Explore our latest collection.</p>
+        <a href="#shop" class="main-button">Shop Now</a>
+    </section>
+
+    <!-- Products Section -->
+    <section class="products" id="shop">
+
+        <h2>Our Collection</h2>
+        <p>Explore something new.</p>
+
+        <div class="product-container">
+
+            <div class="product-card">
+                <img src="images/product1.jpg" alt="Sunglasses">
+                <h3>Premium Sunglasses</h3>
+                <p>₹999</p>
+                <button onclick="addToCart('Premium Sunglasses')">
+                    Add to Cart
+                </button>
+            </div>
+
+            <div class="product-card">
+                <img src="images/product2.jpg" alt="Handbag">
+                <h3>Classic Handbag</h3>
+                <p>₹1,499</p>
+                <button onclick="addToCart('Classic Handbag')">
+                    Add to Cart
+                </button>
+            </div>
+
+            <div class="product-card">
+                <img src="images/product3.jpg" alt="Sneakers">
+                <h3>Travel Sneakers</h3>
+                <p>₹1,199</p>
+                <button onclick="addToCart('Travel Sneakers')">
+                    Add to Cart
+                </button>
+            </div>
+
+        </div>
+
+        <p class="cart-count">Cart Items: <span id="cart-count">0</span></p>
+
+    </section>
+
+    <!-- About Section -->
+    <section class="about" id="about">
+        <h2>About Cultre Boat</h2>
+
+        <p>
+            Cultre Boat brings you a unique collection
+            of stylish and quality products.
+            Discover your style with our latest collection.
+        </p>
+    </section>
+
+    <!-- Contact Section -->
+    <section class="contact" id="contact">
+        <h2>Contact Us</h2>
+
+        <p>We would love to hear from you!</p>
+
+        <p>Email: hello@cultreboat.com</p>
+
+        <a href="mailto:hello@cultreboat.com">
+            Contact Us
+        </a>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <h3>CULTRE BOAT</h3>
+        <p>Discover Your Style. Explore Something New.</p>
+        <p>© 2026 Cultre Boat. All Rights Reserved.</p>
+    </footer>
+
+    <script src="script.js"></script>
+
+</body>
+</html>
